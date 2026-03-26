@@ -1,0 +1,357 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: pink;
+  color: white;
+}
+
+header nav a {
+  color: black;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  height: 200px;
+  background: #ddd;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* Main Section */
+.main {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Journey */
+.journey {
+  flex: 2;
+}
+
+.journey h2 {
+  margin-bottom: 10px;
+}
+
+.journey p {
+  margin-bottom: 10px;
+}
+
+/* Forms */
+.forms {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-box {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 8px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #555;
+}
+
+/* Services */
+.services {
+  padding: 20px;
+}
+
+.services h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.card {
+  height: 150px;
+  width:400px;
+  background: #ccc;
+  border-radius: 10px;
+}
+
+
+@media (max-width: 768px) {
+
+  .main {
+    flex-direction: column;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+  /* Footer */
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 20px 10px;
+  margin-top: 30px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.footer-box h3 {
+  margin-bottom: 15px;
+}
+
+.footer-box p,
+.footer-box li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+.footer-box ul {
+  list-style: none;
+}
+
+.footer-box ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer-box ul li a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+
+
+/* Contact Hero */
+.contact-hero {
+  background: #555;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 40px 20px;
+}
+
+.contact-container {
+  display: flex;
+  gap: 30px;
+}
+
+/* Contact Info */
+.contact-info {
+  flex: 1;
+}
+
+.contact-info p {
+  margin: 10px 0;
+}
+
+/* Contact Form */
+.contact-form {
+  flex: 1;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact-form form input,
+.contact-form form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 10px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: darkred;
+}
+
+/* Map */
+.map iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .contact-container {
+    flex-direction: column;
+  }
+
+}
+/* Services Hero */
+.services-hero {
+  background: #444;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.services-hero p {
+  margin-top: 10px;
+}
+
+/* Services Grid */
+.services-page {
+  padding: 40px 20px;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  background: #ddd;
+  transform: translateY(-5px);
+}
+
+/* Detail Section */
+.services-detail {
+  display: flex;
+  gap: 20px;
+  padding: 40px 20px;
+  background: #eee;
+}
+
+.detail-box {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* CTA */
+.services-cta {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.services-cta button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .services-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-detail {
+    flex-direction: column;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .services-container {
+    grid-template-columns: 1fr;
+  }
+
+}

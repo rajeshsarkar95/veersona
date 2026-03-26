@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+  
+  /* About Hero */
+.about-hero {
+  background: #444;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* About Section */
+.about-section {
+  padding: 40px 20px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Mission */
+.mission {
+  display: flex;
+  gap: 20px;
+  padding: 40px 20px;
+  background: #f5f5f5;
+}
+
+.mission-box {
+  flex: 1;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Team */
+.team {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.team-card {
+  background: #eee;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.team-card img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* CTA */
+.cta {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.cta button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .mission {
+    flex-direction: column;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+  
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo"><img src="logo1.png" height="55px" width="80px"></div>
+  <nav>
+      <a href="index.html">Home</a>
+    <a href="aboutus.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="services.html">Services</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="about-hero">
+  <h1>About Us</h1>
+</section>
+
+<!-- About Content -->
+<section class="about-section">
+  <div class="about-container">
+
+    <div class="about-text">
+      <h2>Our Story</h2>
+      <p>
+        We started our journey in 2020 by providing infrastructure for 
+        conducting competitive examinations across India. Our goal is 
+        to deliver secure, reliable, and high-quality services.
+      </p>
+      <p>
+        We have a strong network of manpower and logistics support 
+        ensuring smooth execution of exams and services nationwide.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="1.jpg" alt="About Image">
+    </div>
+
+  </div>
+</section>
+
+<!-- Mission Vision -->
+<section class="mission">
+  <div class="mission-box">
+    <h3>Our Mission</h3>
+    <p>To provide reliable and secure examination infrastructure across India.</p>
+  </div>
+
+  <div class="mission-box">
+    <h3>Our Vision</h3>
+    <p>To become India’s leading service provider in exam infrastructure.</p>
+  </div>
+</section>
+
+<!-- Team -->
+
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Want to Work With Us?</h2>
+  <button>Contact Us</button>
+</section>
+
+
+
+
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-box">
+      <h3>About Us</h3>
+      <p>
+        We provide infrastructure and manpower services for competitive 
+        examinations across India with secure and reliable solutions.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+       <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="#">Services</a>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-box">
+      <h3>Services</h3>
+      <ul>
+        <li>Exam Infrastructure</li>
+        <li>Security Services</li>
+        <li>OMR Solutions</li>
+        <li>Logistics Support</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: info@veersona.com</p>
+      <p>Phone: +91 7467869777  +91 7534853541 </p>
+      <p>India</p>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Your Company | All Rights Reserved</p>
+  </div>
+
+</footer>
+
+</body>
+</html>
